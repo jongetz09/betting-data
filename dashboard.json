@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T02:01:13.086402+00:00",
+ "generated_at": "2026-11-29T05:01:09.248696+00:00",
  "pipeline_run": {
-  "run_at": "2026-11-29T02:00:26.135129+00:00",
+  "run_at": "2026-11-29T05:00:24.633681+00:00",
   "window_start": "2026-11-29",
   "window_end": "2026-12-06",
   "games_seen": 375,
   "with_spread": 45,
   "rated": 43,
-  "bets_found": 5,
-  "graded": 4
+  "bets_found": 6,
+  "graded": 1
  },
  "recommendations": [
   {
@@ -3661,13 +3661,13 @@
    "bet_team": "South Carolina St.",
    "signals": "tier1_tail",
    "units": 1.0,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -1.0,
    "market": "spread",
    "market_total": null,
    "torvik_total": null,
-   "home_score": null,
-   "away_score": null
+   "home_score": 79,
+   "away_score": 53
   },
   {
    "run_at": "2026-11-28T05:00:23.922763+00:00",
@@ -3774,6 +3774,29 @@
    "public_home_pct": 0.0,
    "bet_side": "away",
    "bet_team": "Canisius",
+   "signals": "tier1_tail",
+   "units": 1.0,
+   "result": null,
+   "pnl": null,
+   "market": "spread",
+   "market_total": null,
+   "torvik_total": null,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "run_at": "2026-11-29T05:00:24.633681+00:00",
+   "game_date": "2026-11-29",
+   "season": 2027,
+   "home": "Ohio St.",
+   "away": "Lipscomb",
+   "conference": "B10",
+   "market_spread": 24.5,
+   "torvik_spread": 15.09,
+   "gap": -9.41,
+   "public_home_pct": 0.0,
+   "bet_side": "away",
+   "bet_team": "Lipscomb",
    "signals": "tier1_tail",
    "units": 1.0,
    "result": null,
