@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T16:02:03.157921+00:00",
+ "generated_at": "2026-12-01T02:01:33.715797+00:00",
  "pipeline_run": {
-  "run_at": "2026-11-30T16:01:11.725290+00:00",
-  "window_start": "2026-11-30",
-  "window_end": "2026-12-07",
-  "games_seen": 339,
-  "with_spread": 10,
-  "rated": 10,
-  "bets_found": 2,
-  "graded": 0
+  "run_at": "2026-12-01T02:00:37.079658+00:00",
+  "window_start": "2026-12-01",
+  "window_end": "2026-12-08",
+  "games_seen": 371,
+  "with_spread": 43,
+  "rated": 42,
+  "bets_found": 0,
+  "graded": 1
  },
  "recommendations": [
   {
@@ -3937,13 +3937,13 @@
    "bet_team": "Florida A&M",
    "signals": "tier1_tail",
    "units": 1.0,
-   "result": null,
-   "pnl": null,
+   "result": "win",
+   "pnl": 0.909,
    "market": "spread",
    "market_total": null,
    "torvik_total": null,
-   "home_score": null,
-   "away_score": null
+   "home_score": 70,
+   "away_score": 54
   },
   {
    "run_at": "2026-11-30T14:00:32.030012+00:00",
