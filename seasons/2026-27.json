@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "season": "2026-27",
- "generated_at": "2026-12-01T02:01:33.858166+00:00",
+ "generated_at": "2026-12-01T05:01:35.144617+00:00",
  "recommendations": [
   {
    "run_at": "2026-11-02T23:49:11.642900+00:00",
@@ -4074,13 +4074,13 @@
    "bet_team": "Montana",
    "signals": "tier1_tail",
    "units": 1.0,
-   "result": null,
-   "pnl": null,
+   "result": "win",
+   "pnl": 0.909,
    "market": "spread",
    "market_total": null,
    "torvik_total": null,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 72,
+   "away_score": 57,
    "source": "live"
   },
   {
@@ -4122,13 +4122,13 @@
    "bet_team": "Southeast Missouri St.",
    "signals": "tier1_tail",
    "units": 1.0,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -1.0,
    "market": "spread",
    "market_total": null,
    "torvik_total": null,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 97,
+   "away_score": 70,
    "source": "live"
   }
  ]
