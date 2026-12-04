@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T05:01:15.341166+00:00",
+ "generated_at": "2026-12-04T05:30:09.335253+00:00",
  "pipeline_run": {
-  "run_at": "2026-12-04T05:00:25.812148+00:00",
+  "run_at": "2026-12-04T05:29:18.580724+00:00",
   "window_start": "2026-12-04",
   "window_end": "2026-12-11",
   "games_seen": 302,
@@ -4006,13 +4006,13 @@
    "bet_team": "Long Beach St.",
    "signals": "tier5_blowout_fade",
    "units": 1.0,
-   "result": null,
-   "pnl": null,
+   "result": "win",
+   "pnl": 0.909,
    "market": "spread",
    "market_total": null,
    "torvik_total": null,
-   "home_score": null,
-   "away_score": null
+   "home_score": 80,
+   "away_score": 68
   }
  ]
 }
