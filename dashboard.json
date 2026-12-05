@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T08:31:17.639297+00:00",
+ "generated_at": "2026-12-05T11:31:17.860195+00:00",
  "pipeline_run": {
-  "run_at": "2026-12-05T08:30:24.117935+00:00",
+  "run_at": "2026-12-05T11:30:23.094211+00:00",
   "window_start": "2026-12-05",
   "window_end": "2026-12-12",
   "games_seen": 377,
   "with_spread": 113,
   "rated": 112,
-  "bets_found": 12,
+  "bets_found": 13,
   "graded": 0
  },
  "recommendations": [
@@ -4287,6 +4287,29 @@
    "market": "total",
    "market_total": 144.5,
    "torvik_total": 138.0,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "run_at": "2026-12-05T11:30:23.094211+00:00",
+   "game_date": "2026-12-05",
+   "season": 2027,
+   "home": "UC Santa Barbara",
+   "away": "Cal Poly",
+   "conference": "BW",
+   "market_spread": 11.5,
+   "torvik_spread": 17.82,
+   "gap": -6.45,
+   "public_home_pct": null,
+   "bet_side": "over",
+   "bet_team": "Over 159.5",
+   "signals": "tier4_totals",
+   "units": 0.75,
+   "result": null,
+   "pnl": null,
+   "market": "total",
+   "market_total": 159.5,
+   "torvik_total": 153.1,
    "home_score": null,
    "away_score": null
   },
