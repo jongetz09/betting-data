@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "season": "2026-27",
- "generated_at": "2026-12-05T05:01:13.123281+00:00",
+ "generated_at": "2026-12-05T08:31:17.781282+00:00",
  "recommendations": [
   {
    "run_at": "2026-11-02T23:49:11.642900+00:00",
@@ -4319,6 +4319,30 @@
    "market": "total",
    "market_total": 152.5,
    "torvik_total": 159.7,
+   "home_score": null,
+   "away_score": null,
+   "source": "live"
+  },
+  {
+   "run_at": "2026-12-05T08:30:24.117935+00:00",
+   "game_date": "2026-12-05",
+   "season": 2027,
+   "home": "Louisiana Monroe",
+   "away": "Georgia St.",
+   "conference": "SB",
+   "market_spread": -5.5,
+   "torvik_spread": -6.68,
+   "gap": -6.37,
+   "public_home_pct": null,
+   "bet_side": "over",
+   "bet_team": "Over 153.5",
+   "signals": "tier4_totals",
+   "units": 0.75,
+   "result": null,
+   "pnl": null,
+   "market": "total",
+   "market_total": 153.5,
+   "torvik_total": 147.1,
    "home_score": null,
    "away_score": null,
    "source": "live"
