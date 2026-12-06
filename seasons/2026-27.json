@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "season": "2026-27",
- "generated_at": "2026-12-06T02:01:12.542407+00:00",
+ "generated_at": "2026-12-06T05:01:13.304482+00:00",
  "recommendations": [
   {
    "run_at": "2026-11-02T23:49:11.642900+00:00",
@@ -4242,13 +4242,13 @@
    "bet_team": "Montana St.",
    "signals": "tier5_blowout_fade",
    "units": 1.0,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -1.0,
    "market": "spread",
    "market_total": null,
    "torvik_total": null,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 80,
+   "away_score": 61,
    "source": "live"
   },
   {
@@ -4386,13 +4386,13 @@
    "bet_team": "Under 142.5",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "win",
+   "pnl": 0.682,
    "market": "total",
    "market_total": 142.5,
    "torvik_total": 149.0,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 80,
+   "away_score": 61,
    "source": "live"
   },
   {
@@ -4506,13 +4506,13 @@
    "bet_team": "Over 144.5",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -0.75,
    "market": "total",
    "market_total": 144.5,
    "torvik_total": 138.0,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 62,
+   "away_score": 73,
    "source": "live"
   },
   {
@@ -4530,13 +4530,13 @@
    "bet_team": "Over 159.5",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -0.75,
    "market": "total",
    "market_total": 159.5,
    "torvik_total": 153.1,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 72,
+   "away_score": 56,
    "source": "live"
   },
   {
