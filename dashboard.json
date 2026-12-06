@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T14:01:20.077533+00:00",
+ "generated_at": "2026-12-06T02:01:12.415356+00:00",
  "pipeline_run": {
-  "run_at": "2026-12-05T14:00:25.182149+00:00",
-  "window_start": "2026-12-05",
-  "window_end": "2026-12-12",
-  "games_seen": 377,
-  "with_spread": 113,
-  "rated": 112,
-  "bets_found": 13,
-  "graded": 0
+  "run_at": "2026-12-06T02:00:29.507847+00:00",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-13",
+  "games_seen": 292,
+  "with_spread": 34,
+  "rated": 34,
+  "bets_found": 2,
+  "graded": 12
  },
  "recommendations": [
   {
@@ -4029,13 +4029,13 @@
    "bet_team": "Memphis",
    "signals": "tier5_blowout_fade",
    "units": 1.0,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -1.0,
    "market": "spread",
    "market_total": null,
    "torvik_total": null,
-   "home_score": null,
-   "away_score": null
+   "home_score": 90,
+   "away_score": 76
   },
   {
    "run_at": "2026-12-05T02:00:30.505269+00:00",
@@ -4052,13 +4052,13 @@
    "bet_team": "Georgia St.",
    "signals": "tier2_conf",
    "units": 1.0,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -1.0,
    "market": "spread",
    "market_total": null,
    "torvik_total": null,
-   "home_score": null,
-   "away_score": null
+   "home_score": 75,
+   "away_score": 80
   },
   {
    "run_at": "2026-12-05T02:00:30.505269+00:00",
@@ -4098,13 +4098,13 @@
    "bet_team": "South Alabama",
    "signals": "tier5_blowout_fade",
    "units": 1.0,
-   "result": null,
-   "pnl": null,
+   "result": "win",
+   "pnl": 0.909,
    "market": "spread",
    "market_total": null,
    "torvik_total": null,
-   "home_score": null,
-   "away_score": null
+   "home_score": 75,
+   "away_score": 65
   },
   {
    "run_at": "2026-12-05T02:00:30.505269+00:00",
@@ -4121,13 +4121,13 @@
    "bet_team": "Over 155.5",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -0.75,
    "market": "total",
    "market_total": 155.5,
    "torvik_total": 148.9,
-   "home_score": null,
-   "away_score": null
+   "home_score": 75,
+   "away_score": 72
   },
   {
    "run_at": "2026-12-05T02:00:30.505269+00:00",
@@ -4144,13 +4144,13 @@
    "bet_team": "Under 152.5",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "win",
+   "pnl": 0.682,
    "market": "total",
    "market_total": 152.5,
    "torvik_total": 159.7,
-   "home_score": null,
-   "away_score": null
+   "home_score": 63,
+   "away_score": 69
   },
   {
    "run_at": "2026-12-05T08:30:24.117935+00:00",
@@ -4167,13 +4167,13 @@
    "bet_team": "Over 153.5",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "win",
+   "pnl": 0.682,
    "market": "total",
    "market_total": 153.5,
    "torvik_total": 147.1,
-   "home_score": null,
-   "away_score": null
+   "home_score": 75,
+   "away_score": 80
   },
   {
    "run_at": "2026-12-05T02:00:30.505269+00:00",
@@ -4190,13 +4190,13 @@
    "bet_team": "Under 142.5",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -0.75,
    "market": "total",
    "market_total": 142.5,
    "torvik_total": 148.7,
-   "home_score": null,
-   "away_score": null
+   "home_score": 92,
+   "away_score": 72
   },
   {
    "run_at": "2026-12-05T02:00:30.505269+00:00",
@@ -4236,13 +4236,13 @@
    "bet_team": "Over 154.5",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "win",
+   "pnl": 0.682,
    "market": "total",
    "market_total": 154.5,
    "torvik_total": 142.5,
-   "home_score": null,
-   "away_score": null
+   "home_score": 82,
+   "away_score": 73
   },
   {
    "run_at": "2026-12-05T13:39:10.218408+00:00",
@@ -4259,13 +4259,13 @@
    "bet_team": "Under 143.5",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -0.75,
    "market": "total",
    "market_total": 143.5,
    "torvik_total": 149.1,
-   "home_score": null,
-   "away_score": null
+   "home_score": 84,
+   "away_score": 66
   },
   {
    "run_at": "2026-12-05T13:39:10.218408+00:00",
@@ -4282,13 +4282,13 @@
    "bet_team": "Under 138.5",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "win",
+   "pnl": 0.682,
    "market": "total",
    "market_total": 138.5,
    "torvik_total": 144.2,
-   "home_score": null,
-   "away_score": null
+   "home_score": 68,
+   "away_score": 63
   },
   {
    "run_at": "2026-12-05T02:00:30.505269+00:00",
@@ -4305,13 +4305,13 @@
    "bet_team": "Over 151.5",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -0.75,
    "market": "total",
    "market_total": 151.5,
    "torvik_total": 144.4,
-   "home_score": null,
-   "away_score": null
+   "home_score": 56,
+   "away_score": 72
   },
   {
    "run_at": "2026-12-05T05:00:23.175594+00:00",
@@ -4374,11 +4374,57 @@
    "bet_team": "Over 144",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -0.75,
    "market": "total",
    "market_total": 144.0,
    "torvik_total": 138.1,
+   "home_score": 68,
+   "away_score": 70
+  },
+  {
+   "run_at": "2026-12-06T02:00:29.507847+00:00",
+   "game_date": "2026-12-06",
+   "season": 2027,
+   "home": "Washington St.",
+   "away": "North Dakota St.",
+   "conference": "P12",
+   "market_spread": 10.5,
+   "torvik_spread": 12.67,
+   "gap": 2.17,
+   "public_home_pct": 0.0,
+   "bet_side": "away",
+   "bet_team": "North Dakota St.",
+   "signals": "tier5_blowout_fade",
+   "units": 1.0,
+   "result": null,
+   "pnl": null,
+   "market": "spread",
+   "market_total": null,
+   "torvik_total": null,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "run_at": "2026-12-06T02:00:29.507847+00:00",
+   "game_date": "2026-12-06",
+   "season": 2027,
+   "home": "Merrimack",
+   "away": "Fairfield",
+   "conference": "Metro",
+   "market_spread": 6.5,
+   "torvik_spread": 3.08,
+   "gap": -6.98,
+   "public_home_pct": null,
+   "bet_side": "over",
+   "bet_team": "Over 129.5",
+   "signals": "tier4_totals",
+   "units": 0.75,
+   "result": null,
+   "pnl": null,
+   "market": "total",
+   "market_total": 129.5,
+   "torvik_total": 122.5,
    "home_score": null,
    "away_score": null
   }
