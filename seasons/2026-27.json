@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "season": "2026-27",
- "generated_at": "2026-12-06T14:01:12.513895+00:00",
+ "generated_at": "2026-12-07T02:01:20.365433+00:00",
  "recommendations": [
   {
    "run_at": "2026-11-02T23:49:11.642900+00:00",
@@ -4578,13 +4578,13 @@
    "bet_team": "North Dakota St.",
    "signals": "tier5_blowout_fade",
    "units": 1.0,
-   "result": null,
-   "pnl": null,
+   "result": "win",
+   "pnl": 0.909,
    "market": "spread",
    "market_total": null,
    "torvik_total": null,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 86,
+   "away_score": 95,
    "source": "live"
   },
   {
@@ -4602,13 +4602,13 @@
    "bet_team": "Over 129.5",
    "signals": "tier4_totals",
    "units": 0.75,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -0.75,
    "market": "total",
    "market_total": 129.5,
    "torvik_total": 122.5,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 67,
+   "away_score": 60,
    "source": "live"
   }
  ]
