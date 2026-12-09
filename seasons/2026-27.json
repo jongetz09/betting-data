@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "season": "2026-27",
- "generated_at": "2026-12-08T15:50:12.461014+00:00",
+ "generated_at": "2026-12-09T02:01:29.894748+00:00",
  "recommendations": [
   {
    "run_at": "2026-11-02T23:49:11.642900+00:00",
@@ -4609,6 +4609,54 @@
    "torvik_total": 122.5,
    "home_score": 67,
    "away_score": 60,
+   "source": "live"
+  },
+  {
+   "run_at": "2026-12-09T02:00:35.569832+00:00",
+   "game_date": "2026-12-09",
+   "season": 2027,
+   "home": "Massachusetts",
+   "away": "Western Michigan",
+   "conference": "MAC",
+   "market_spread": 1.5,
+   "torvik_spread": -0.25,
+   "gap": -1.75,
+   "public_home_pct": 0.0,
+   "bet_side": "home",
+   "bet_team": "Massachusetts",
+   "signals": "tier5_blowout_fade",
+   "units": 1.0,
+   "result": null,
+   "pnl": null,
+   "market": "spread",
+   "market_total": null,
+   "torvik_total": null,
+   "home_score": null,
+   "away_score": null,
+   "source": "live"
+  },
+  {
+   "run_at": "2026-12-09T02:00:35.569832+00:00",
+   "game_date": "2026-12-09",
+   "season": 2027,
+   "home": "Toledo",
+   "away": "Eastern Michigan",
+   "conference": "MAC",
+   "market_spread": 3.5,
+   "torvik_spread": 1.51,
+   "gap": -1.99,
+   "public_home_pct": 0.0,
+   "bet_side": "away",
+   "bet_team": "Eastern Michigan",
+   "signals": "tier5_blowout_fade",
+   "units": 1.0,
+   "result": null,
+   "pnl": null,
+   "market": "spread",
+   "market_total": null,
+   "torvik_total": null,
+   "home_score": null,
+   "away_score": null,
    "source": "live"
   }
  ]
