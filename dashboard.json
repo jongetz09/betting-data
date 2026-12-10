@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T18:18:43.292821+00:00",
+ "generated_at": "2026-12-10T02:01:17.968955+00:00",
  "pipeline_run": {
-  "run_at": "2026-12-09T18:17:59.129086+00:00",
-  "window_start": "2026-12-09",
-  "window_end": "2026-12-16",
-  "games_seen": 289,
-  "with_spread": 47,
-  "rated": 46,
-  "bets_found": 2,
-  "graded": 0
+  "run_at": "2026-12-10T02:00:30.101003+00:00",
+  "window_start": "2026-12-10",
+  "window_end": "2026-12-17",
+  "games_seen": 264,
+  "with_spread": 15,
+  "rated": 14,
+  "bets_found": 0,
+  "graded": 1
  },
  "recommendations": [
   {
@@ -4466,13 +4466,13 @@
    "bet_team": "Eastern Michigan",
    "signals": "tier5_blowout_fade",
    "units": 1.0,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -1.0,
    "market": "spread",
    "market_total": null,
    "torvik_total": null,
-   "home_score": null,
-   "away_score": null
+   "home_score": 80,
+   "away_score": 67
   }
  ]
 }
