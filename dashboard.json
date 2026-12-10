@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T14:01:13.882621+00:00",
+ "generated_at": "2026-12-10T20:03:04.790902+00:00",
  "pipeline_run": {
-  "run_at": "2026-12-10T14:00:23.125695+00:00",
+  "run_at": "2026-12-10T20:02:20.298146+00:00",
   "window_start": "2026-12-10",
   "window_end": "2026-12-17",
   "games_seen": 264,
-  "with_spread": 15,
-  "rated": 14,
-  "bets_found": 0,
+  "with_spread": 27,
+  "rated": 26,
+  "bets_found": 2,
   "graded": 0
  },
  "recommendations": [
@@ -4473,6 +4473,52 @@
    "torvik_total": null,
    "home_score": 80,
    "away_score": 67
+  },
+  {
+   "run_at": "2026-12-10T20:02:20.298146+00:00",
+   "game_date": "2026-12-11",
+   "season": 2027,
+   "home": "San Diego St.",
+   "away": "Montana St.",
+   "conference": "P12",
+   "market_spread": 14.5,
+   "torvik_spread": 10.56,
+   "gap": -3.94,
+   "public_home_pct": 0.0,
+   "bet_side": "home",
+   "bet_team": "San Diego St.",
+   "signals": "tier5_blowout_fade",
+   "units": 1.0,
+   "result": null,
+   "pnl": null,
+   "market": "spread",
+   "market_total": null,
+   "torvik_total": null,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "run_at": "2026-12-10T20:02:20.298146+00:00",
+   "game_date": "2026-12-12",
+   "season": 2027,
+   "home": "Kentucky",
+   "away": "Louisville",
+   "conference": "SEC",
+   "market_spread": -1.5,
+   "torvik_spread": -5.98,
+   "gap": -4.48,
+   "public_home_pct": 0.0,
+   "bet_side": "home",
+   "bet_team": "Kentucky",
+   "signals": "tier5_blowout_fade",
+   "units": 1.0,
+   "result": null,
+   "pnl": null,
+   "market": "spread",
+   "market_total": null,
+   "torvik_total": null,
+   "home_score": null,
+   "away_score": null
   }
  ]
 }
