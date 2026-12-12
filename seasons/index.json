@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T02:01:19.903192+00:00",
+ "generated_at": "2026-12-12T05:01:34.016212+00:00",
  "seasons": [
   {
    "id": "2026-27",
    "path": "seasons/2026-27.json",
-   "graded": 194,
+   "graded": 195,
    "first_date": "2026-11-02",
    "last_date": "2026-12-12",
    "sources": [
