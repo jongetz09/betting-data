@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T14:01:20.374280+00:00",
+ "generated_at": "2026-12-14T21:27:55.759144+00:00",
  "pipeline_run": {
-  "run_at": "2026-12-14T14:00:31.605008+00:00",
+  "run_at": "2026-12-14T21:27:10.966671+00:00",
   "window_start": "2026-12-14",
   "window_end": "2026-12-21",
-  "games_seen": 316,
-  "with_spread": 11,
-  "rated": 10,
-  "bets_found": 0,
+  "games_seen": 315,
+  "with_spread": 45,
+  "rated": 44,
+  "bets_found": 1,
   "graded": 0
  },
  "recommendations": [
@@ -4588,6 +4588,29 @@
    "torvik_total": null,
    "home_score": 105,
    "away_score": 103
+  },
+  {
+   "run_at": "2026-12-14T21:27:10.966671+00:00",
+   "game_date": "2026-12-15",
+   "season": 2027,
+   "home": "Monmouth",
+   "away": "Siena",
+   "conference": "CAA",
+   "market_spread": -6.5,
+   "torvik_spread": -8.32,
+   "gap": -1.82,
+   "public_home_pct": 0.0,
+   "bet_side": "away",
+   "bet_team": "Siena",
+   "signals": "tier5_blowout_fade",
+   "units": 1.0,
+   "result": null,
+   "pnl": null,
+   "market": "spread",
+   "market_total": null,
+   "torvik_total": null,
+   "home_score": null,
+   "away_score": null
   }
  ]
 }
