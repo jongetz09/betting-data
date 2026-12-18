@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "season": "2026-27",
- "generated_at": "2026-12-18T02:01:26.962824+00:00",
+ "generated_at": "2026-12-18T05:01:21.183689+00:00",
  "recommendations": [
   {
    "run_at": "2026-11-02T23:49:11.642900+00:00",
@@ -4873,6 +4873,30 @@
    "torvik_total": null,
    "home_score": 75,
    "away_score": 68,
+   "source": "live"
+  },
+  {
+   "run_at": "2026-12-18T05:00:24.278154+00:00",
+   "game_date": "2026-12-18",
+   "season": 2027,
+   "home": "Niagara",
+   "away": "Binghamton",
+   "conference": "Metro",
+   "market_spread": 2.5,
+   "torvik_spread": -1.42,
+   "gap": -3.92,
+   "public_home_pct": 0.0,
+   "bet_side": "home",
+   "bet_team": "Niagara",
+   "signals": "tier5_blowout_fade",
+   "units": 1.0,
+   "result": null,
+   "pnl": null,
+   "market": "spread",
+   "market_total": null,
+   "torvik_total": null,
+   "home_score": null,
+   "away_score": null,
    "source": "live"
   }
  ]
