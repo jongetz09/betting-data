@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T14:01:27.357431+00:00",
+ "generated_at": "2026-12-21T02:01:23.385939+00:00",
  "pipeline_run": {
-  "run_at": "2026-12-20T14:00:31.658843+00:00",
-  "window_start": "2026-12-20",
-  "window_end": "2026-12-27",
-  "games_seen": 173,
-  "with_spread": 33,
-  "rated": 33,
-  "bets_found": 1,
-  "graded": 0
+  "run_at": "2026-12-21T02:00:37.945743+00:00",
+  "window_start": "2026-12-21",
+  "window_end": "2026-12-28",
+  "games_seen": 151,
+  "with_spread": 46,
+  "rated": 43,
+  "bets_found": 0,
+  "graded": 1
  },
  "recommendations": [
   {
@@ -4880,13 +4880,13 @@
    "bet_team": "Siena",
    "signals": "tier5_blowout_fade",
    "units": 1.0,
-   "result": null,
-   "pnl": null,
+   "result": "loss",
+   "pnl": -1.0,
    "market": "spread",
    "market_total": null,
    "torvik_total": null,
-   "home_score": null,
-   "away_score": null
+   "home_score": 102,
+   "away_score": 82
   }
  ]
 }
