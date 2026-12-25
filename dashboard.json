@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T14:01:17.725741+00:00",
+ "generated_at": "2026-12-25T02:01:13.780522+00:00",
  "pipeline_run": {
-  "run_at": "2026-12-24T14:00:30.727117+00:00",
-  "window_start": "2026-12-24",
-  "window_end": "2026-12-31",
-  "games_seen": 160,
-  "with_spread": 0,
-  "rated": 0,
+  "run_at": "2026-12-25T02:00:29.450430+00:00",
+  "window_start": "2026-12-25",
+  "window_end": "2027-01-01",
+  "games_seen": 172,
+  "with_spread": 4,
+  "rated": 4,
   "bets_found": 0,
   "graded": 0
  },
