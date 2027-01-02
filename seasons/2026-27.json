@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "season": "2026-27",
- "generated_at": "2027-01-02T11:43:12.338837+00:00",
+ "generated_at": "2027-01-02T14:01:28.742292+00:00",
  "recommendations": [
   {
    "run_at": "2026-11-02T23:49:11.642900+00:00",
@@ -5495,6 +5495,30 @@
    "market": "total",
    "market_total": 146.5,
    "torvik_total": 140.9,
+   "home_score": null,
+   "away_score": null,
+   "source": "live"
+  },
+  {
+   "run_at": "2027-01-02T14:00:31.294865+00:00",
+   "game_date": "2027-01-02",
+   "season": 2027,
+   "home": "Montana St.",
+   "away": "Northern Colorado",
+   "conference": "BSky",
+   "market_spread": 13.5,
+   "torvik_spread": 13.24,
+   "gap": -5.95,
+   "public_home_pct": null,
+   "bet_side": "over",
+   "bet_team": "Over 152.5",
+   "signals": "tier4_totals",
+   "units": 0.75,
+   "result": null,
+   "pnl": null,
+   "market": "total",
+   "market_total": 152.5,
+   "torvik_total": 146.5,
    "home_score": null,
    "away_score": null,
    "source": "live"
